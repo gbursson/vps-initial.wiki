@@ -1,37 +1,42 @@
-# vps-initial
-
-### System-wide update
+System-wide update
 ```
 # as root
 pacman -Syu
 ```
 
-### Adding and enabling new user.
-```
-# as root
-adduser -m -G wheel <username>
-visudo <uncomment wheel line>
-```
-
-## Installation
-```
-pacman -S bash-completion
-
-
-### Enabling ufw firewall and opening SSH Limited port
+Enabling ufw firewall and opening SSH Limited port
 ```
 pacman -S ufw
 ufw allow SSH
 ufw limit SSH
 ```
 
+Adding and enabling new user (_crucial, as next step is to disable root login_).
+```
+# as root
+adduser -m -G wheel <username>
+visudo
+```
+uncomment ```%wheel ALL=(ALL) ALL``` line
 
-
-### Disable root account
+Disable root account and disable root login for SSH
 ```
 $ as a regular user
 sudo passwd -l root
 ```
+Modify ```/etc/ssh/sshd_config``` file and change ```PermitRootLogin``` directive to ```no```
+```
+sudo vim /etc/ssh/sshd_config
+```
+
+
+
+
+
+
+## Installation
+```
+pacman -S bash-completion
 
 - ### Various utilities install
 - ```
