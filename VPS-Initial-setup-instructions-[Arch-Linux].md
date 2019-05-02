@@ -30,26 +30,3 @@ sudo vim /etc/ssh/sshd_config
 ```
 
 
-
-
-
-
-## Installation
-```
-pacman -S bash-completion
-
-- ### Various utilities install
-- ```
-- # as a regular user
-- sudo pacman -S htop 
-
-
-## _TODO_
-<<<<<<< HEAD
-add pathogen installation
-add dotbot installation
-add git config section? [or is it included in dotbot?]
-=======
-add pathogen installation
-add dotbot installation
->>>>>>> c65d8834a915333073d5167a6eb1251f6f610fec
