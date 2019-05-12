@@ -15,6 +15,7 @@ Adding and enabling new user (_crucial, as next step is to disable root login_).
 ```
 # as root
 useradd -m -G wheel <username>
+passwd <username>
 visudo
 ```
 uncomment ```%wheel ALL=(ALL) ALL``` line
