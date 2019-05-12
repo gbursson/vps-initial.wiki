@@ -14,7 +14,7 @@ ufw limit SSH
 Adding and enabling new user (_crucial, as next step is to disable root login_).
 ```
 # as root
-adduser -m -G wheel <username>
+useradd -m -G wheel <username>
 visudo
 ```
 uncomment ```%wheel ALL=(ALL) ALL``` line
