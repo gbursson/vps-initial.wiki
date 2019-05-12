@@ -18,7 +18,7 @@ useradd -m -G wheel <username>
 passwd <username>
 visudo
 ```
-uncomment ```%wheel ALL=(ALL) ALL``` line
+uncomment `%wheel ALL=(ALL) ALL` line
 
 Disable root account and disable root login for SSH
 ```
