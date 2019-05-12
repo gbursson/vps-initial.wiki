@@ -25,7 +25,8 @@ Disable root account and disable root login for SSH
 $ as a regular user
 sudo passwd -l root
 ```
-Modify `/etc/ssh/sshd_config` file and change `PermitRootLogin` directive to `no`
+Modify `/etc/ssh/sshd_config` file and change `PermitRootLogin` directive to `no`.
+Also, you can modify `Port` directive(s) to change/add SSH listening ports.
 
 ```
 sudo vim /etc/ssh/sshd_config
