@@ -30,4 +30,7 @@ Modify ```/etc/ssh/sshd_config``` file and change ```PermitRootLogin``` directiv
 sudo vim /etc/ssh/sshd_config
 ```
 
-
+```
+sudo hostnamectl set-hostname VPS
+sudo hostnamectl set-icon-name VPS
+```
