@@ -1,6 +1,6 @@
 ```
-# as root
-pacman -S docker docker-compose
-usermod -aG docker <username>
-systemctl enable docker
+$ as user
+sudo pacman -S docker docker-compose
+sudo usermod -aG docker <username>
+sudo systemctl enable docker
 ```
